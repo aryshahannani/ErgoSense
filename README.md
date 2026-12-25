@@ -50,15 +50,28 @@ The system provides real-time feedback through LEDs, a vibration motor, a passiv
 - Sensor readings displayed on the OLED and Node-RED dashboard.
 
 ### 6. Node-RED Communication
-The current prototype uses USB Serial communication to transfer sensor readings from the Arduino to the Node-RED dashboard.
 
-MQTT-based wireless communication using Wi-Fi is planned for future development.
+The current ErgoSense prototype uses USB Serial communication to transfer sensor readings from the Arduino UNO R4 WiFi to the Node-RED dashboard.
+
+The Arduino sends sensor data in JSON format through the serial connection at a baud rate of 9600. Node-RED processes the received data and displays the sensor readings through Dashboard 2.0.
+
+MQTT-based wireless communication using Wi-Fi is planned as a future improvement.
 
 ### 7. Current Development Status
-This repository contains the current working version of the ErgoSense Arduino source code. Further testing, refinement and communication improvements are part of the ongoing development.
+
+The current prototype has successfully integrated the main sensors and output components with the Node-RED dashboard.
+
+Further improvements are still being carried out, particularly in:
+- Improving the stability and accuracy of posture readings on the dashboard.
+- Refining the Node-RED function nodes and alert conditions.
+- Improving the handling of serial data during calibration and power-saving mode.
+- Implementing MQTT communication for wireless data transmission.
+
+The uploaded files represent the current development version of the project and may be updated as improvements are made.
 
 ### 8. Repository Contents
+
 - `ErgoSense.ino` – Arduino source code.
-- `README.md` – Project information and documentation.
-- `Node-RED/` – Node-RED flow export (to be added).
+- `README.md` – Project overview and documentation.
+- `Node-RED/flows.json` – Current Node-RED dashboard flow configuration.
 - `Images/` – Circuit schematic and prototype photographs (to be added).
